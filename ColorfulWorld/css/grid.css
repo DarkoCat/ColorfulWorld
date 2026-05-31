@@ -1,0 +1,128 @@
+.contariner {
+	width: 400px;
+	height: 400px;
+	border: 1px #EF00EF solid;
+	background: #000000;
+}
+
+.grid0 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	margin-left: 1px;
+}
+
+.grid1 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #FF88FF;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #FFB7FF 8%, #FF88FF 50%, #FFB7FF 100%);
+}
+
+.grid2 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #0066FF;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #5E9EFF 8%, #0066FF 50%, #5E9EFF 100%);
+}
+
+.grid3 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #8724FF;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #C08DFF 8%, #8724FF 50%, #C08DFF 100%);
+}
+
+.grid4 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-top: 1px solid;
+	border-color: #66CCCC;
+	border-radius: 6px;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #A3E0E0 8%, #66CCCC 50%, #94DBDB 100%);
+}
+
+.grid5 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #FF6666;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #FFA3A3 8%, #FF6666 50%, #FFA3A3 100%);
+}
+
+.grid6 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #BBBBBB;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #D6D6D6 8%, #BBBBBB 50%, #D6D6D6 100%);
+}
+
+.grid7 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #FF9900;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #FFC266 8%, #FF9900 50%, #FFC266 100%);
+}
+
+.grid8 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #00CC00;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #66E066 8%, #00CC00 50%, #66E066 100%);
+}
+
+.grid9 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #CCCC66;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #DFDF9E 8%, #CCCC66 50%, #DFDF9E 100%);
+}
+
+.grid10 {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	border-color: #CC6600;
+	margin-left: 1px;
+	background: -moz-linear-gradient(top, #E0A366 8%, #CC6600 50%, #E0A366 100%);
+}
+
+.base-grid div span:hover {
+	box-shadow: inset -1px -1px 19px rgba(255,255,255,.5) !important;
+}

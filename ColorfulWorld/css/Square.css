@@ -1,0 +1,105 @@
+.square {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border-radius: 6px;
+	border-top: 1px solid;
+	margin-left: 1px;
+}
+
+.transparent-square {
+	border-radius: 0;
+	border: 0 none;
+}
+.transparent-square:hover {
+    background-color: gray;
+}
+.pink-square {
+	border-color: #FF88FF;
+	background: -moz-linear-gradient(top, #FFB7FF 8%, #FF88FF 50%, #FFB7FF 100%);
+	background: -webkit-linear-gradient(top, #FFB7FF 8%, #FF88FF 50%, #FFB7FF 100%);
+	background: -ms-linear-gradient(top, #FFB7FF 8%, #FF88FF 50%, #FFB7FF 100%);
+	background: -o-linear-gradient(top, #FFB7FF 8%, #FF88FF 50%, #FFB7FF 100%);
+	background: linear-gradient(top, #FFB7FF 8%, #FF88FF 50%, #FFB7FF 100%);
+}
+
+.blue-square {
+	border-color: #0066FF;
+	background: -moz-linear-gradient(top, #5E9EFF 8%, #0066FF 50%, #5E9EFF 100%);
+	background: -webkit-linear-gradient(top, #5E9EFF 8%, #0066FF 50%, #5E9EFF 100%);
+	background: -ms-linear-gradient(top, #5E9EFF 8%, #0066FF 50%, #5E9EFF 100%);
+	background: -o-linear-gradient(top, #5E9EFF 8%, #0066FF 50%, #5E9EFF 100%);
+	background: linear-gradient(top, #5E9EFF 8%, #0066FF 50%, #5E9EFF 100%);
+}
+
+.lightblue-square {
+	border-color: #66CCCC;
+	background: -moz-linear-gradient(top, #A3E0E0 8%, #66CCCC 50%, #94DBDB 100%);
+	background: -webkit-linear-gradient(top, #A3E0E0 8%, #66CCCC 50%, #94DBDB 100%);
+	background: -ms-linear-gradient(top, #A3E0E0 8%, #66CCCC 50%, #94DBDB 100%);
+	background: -o-linear-gradient(top, #A3E0E0 8%, #66CCCC 50%, #94DBDB 100%);
+	background: linear-gradient(top, #A3E0E0 8%, #66CCCC 50%, #94DBDB 100%);
+}
+
+.prue-square {
+	border-color: #8724FF;
+	background: -moz-linear-gradient(top, #C08DFF 8%, #8724FF 50%, #C08DFF 100%);
+	background: -webkit-linear-gradient(top, #C08DFF 8%, #8724FF 50%, #C08DFF 100%);
+	background: -ms-linear-gradient(top, #C08DFF 8%, #8724FF 50%, #C08DFF 100%);
+	background: -o-linear-gradient(top, #C08DFF 8%, #8724FF 50%, #C08DFF 100%);
+	background: linear-gradient(top, #C08DFF 8%, #8724FF 50%, #C08DFF 100%);
+}
+
+.red-square {
+	border-color: #FF6666;
+	background: -moz-linear-gradient(top, #FFA3A3 8%, #FF6666 50%, #FFA3A3 100%);
+	background: -webkit-linear-gradient(top, #FFA3A3 8%, #FF6666 50%, #FFA3A3 100%);
+	background: -ms-linear-gradient(top, #FFA3A3 8%, #FF6666 50%, #FFA3A3 100%);
+	background: -o-linear-gradient(top, #FFA3A3 8%, #FF6666 50%, #FFA3A3 100%);
+	background: linear-gradient(top, #FFA3A3 8%, #FF6666 50%, #FFA3A3 100%);
+}
+
+.gray-square {
+	border-color: #BBBBBB;
+	background: -moz-linear-gradient(top, #D6D6D6 8%, #BBBBBB 50%, #D6D6D6 100%);
+	background: -webkit-linear-gradient(top, #D6D6D6 8%, #BBBBBB 50%, #D6D6D6 100%);
+	background: -ms-linear-gradient(top, #D6D6D6 8%, #BBBBBB 50%, #D6D6D6 100%);
+	background: -o-linear-gradient(top, #D6D6D6 8%, #BBBBBB 50%, #D6D6D6 100%);
+	background: linear-gradient(top, #D6D6D6 8%, #BBBBBB 50%, #D6D6D6 100%);
+}
+
+.yellow-square {
+	border-color: #FF9900;
+	background: -moz-linear-gradient(top, #FFC266 8%, #FF9900 50%, #FFC266 100%);
+	background: -webkit-linear-gradient(top, #FFC266 8%, #FF9900 50%, #FFC266 100%);
+	background: -ms-linear-gradient(top, #FFC266 8%, #FF9900 50%, #FFC266 100%);
+	background: -o-linear-gradient(top, #FFC266 8%, #FF9900 50%, #FFC266 100%);
+	background: linear-gradient(top, #FFC266 8%, #FF9900 50%, #FFC266 100%);
+}
+
+.lightyellow-square {
+	border-color: #CCCC66;
+	background: -moz-linear-gradient(top, #DFDF9E 8%, #CCCC66 50%, #DFDF9E 100%);
+	background: -webkit-linear-gradient(top, #DFDF9E 8%, #CCCC66 50%, #DFDF9E 100%);
+	background: -ms-linear-gradient(top, #DFDF9E 8%, #CCCC66 50%, #DFDF9E 100%);
+	background: -o-linear-gradient(top, #DFDF9E 8%, #CCCC66 50%, #DFDF9E 100%);
+	background: linear-gradient(top, #DFDF9E 8%, #CCCC66 50%, #DFDF9E 100%);
+}
+
+.orange-square {
+	border-color: #CC6600;
+	background: -moz-linear-gradient(top, #E0A366 8%, #CC6600 50%, #E0A366 100%);
+	background: -webkit-linear-gradient(top, #E0A366 8%, #CC6600 50%, #E0A366 100%);
+	background: -ms-linear-gradient(top, #E0A366 8%, #CC6600 50%, #E0A366 100%);
+	background: -o-linear-gradient(top, #E0A366 8%, #CC6600 50%, #E0A366 100%);
+	background: linear-gradient(top, #E0A366 8%, #CC6600 50%, #E0A366 100%);
+}
+
+.green-square {
+	border-color: #00CC00;
+	background: -moz-linear-gradient(top, #66E066 8%, #00CC00 50%, #66E066 100%);
+	background: -webkit-linear-gradient(top, #66E066 8%, #00CC00 50%, #66E066 100%);
+	background: -ms-linear-gradient(top, #66E066 8%, #00CC00 50%, #66E066 100%);
+	background: -o-linear-gradient(top, #66E066 8%, #00CC00 50%, #66E066 100%);
+	background: linear-gradient(top, #66E066 8%, #00CC00 50%, #66E066 100%);
+}

@@ -1,0 +1,164 @@
+/*COMMON*/
+a {
+	text-decoration: none;
+}
+
+/**/
+#banner {
+	margin: 10px auto;
+	display: block;
+}
+
+#root {
+	position: relative;
+	width: 675px;
+	height: 475px;
+	border: 1px solid #D9CBD9;
+	-webkit-box-shadow: 1px 2px 3px #BCADBC;
+	-moz-box-shadow: 1px 2px 3px #BCADBC;
+	box-shadow: 1px 2px 3px #BCADBC;
+	-webkit-border-radius: 12px;
+	-moz-border-radius: 12px;
+	border-radius: 12px;
+	padding: 10px;
+	background: #fff;
+	margin: 10px auto;
+}
+
+#content {
+	position: relative;
+	width: 625px;
+	height: 400px;
+	border: 1px solid #C3C3C3;
+	margin: 10px auto;
+	-webkit-box-shadow: 1px 2px 3px #BCADBC;
+	-moz-box-shadow: 1px 2px 3px #BCADBC;
+	box-shadow: 1px 2px 3px #BCADBC;
+	overflow:hidden;
+}
+
+#base-board {
+	position: relative;
+}
+
+#base-board > .grid-level > .cell > .square:hover {
+	box-shadow: inset -1px -1px 19px rgba(255,255,255,0.5) !important;
+}
+#timerbox {
+	width: 480px;
+	border: 1px solid black;
+}
+#timerScroll {
+	width: 480px;
+	height: 10px;
+	background-color: #FFC0CB;
+}
+#timer{
+	color:red;
+	display:inline;
+}
+
+#scoreBar{
+	margin: auto;
+	width: 625px;
+}
+
+#score{
+	font-weight: bold;	
+}
+
+#controlBar{
+	margin: 10px auto;
+	width: 625px;
+}
+  
+#replay{
+	background-color: #00CC00;
+	color: white;
+	border: 1px solid gray;
+	width: 60px;
+	height: 24px;
+	float: right;
+	text-align:center;
+	margin:auto;
+	cursor:pointer;
+}
+
+#result {
+	display:none;
+	z-index:999;
+	width:675px;
+	height:460px;
+	margin:0 auto;
+	position:absolute;
+	top:0px;
+	text-align:center;
+}
+#show {
+	margin-top:80px;
+	font:50pt "Arial Black";
+	color: #FF6666;
+	text-shadow: 2px 2px white, -2px -2px white, 2px -2px white, -2px 2px white;
+}
+
+#spec {
+	display:inline;
+	color: white;
+	background-color: black; 
+}
+
+#again {
+	width: 180px;
+	height: 36px;
+	line-height:36px;
+	background-color: #00CC00;
+	color: white;
+	font-size:larger;
+	font-style:oblique;
+	font-weight: bold;
+	-webkit-border-radius: 10px;
+	-moz-border-radius: 10px;
+	border-radius: 10px;
+	margin: 80px auto;
+	border: 3px solid white;
+	-webkit-box-shadow: 2px 3px 5px #BCADBC;
+	-moz-box-shadow: 2px 3px 5px #BCADBC;
+	box-shadow: 2px 3px 5px #BCADBC;
+	cursor:pointer;
+}
+#result > #again:hover {
+
+}
+
+.grid-level {
+	width: 625px;
+	height: 25px;
+	line-height: 25px;
+}
+.grid-level-half {
+	width: 625px;
+	height: 12px;
+	line-height: 12px;
+}
+.cell {
+	display:table-cell;
+	width: 25px;
+	height: 25px;
+}
+
+.gray-cell {
+	background-color: #EDEDED;
+}
+
+.white-cell {
+	background-color: white;
+}
+
+.guide {
+	position: absolute;
+	margin-left: 28%;
+}
+
+.grayworld div,a,p{
+	color:gray;
+}
